@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Source/">
+    <Project Path="AuthAPI.Api/AuthAPI.Api.csproj" />
+    <Project Path="AuthAPI.Application/AuthAPI.Application.csproj" />
+    <Project Path="AuthAPI.Domain/AuthAPI.Domain.csproj" />
+    <Project Path="AuthAPI.Infraestructure/AuthAPI.Infraestructure.csproj" />
+  </Folder>
+</Solution>
